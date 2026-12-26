@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rayleighstack-server"
+version = "1.0.0"
+description = "GPU-accelerated Raw-Bayer multi-frame super-resolution offload server for RayleighStack Android."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.24",
+    "opencv-python-headless>=4.8",
+    "torch>=2.1",
+]
+
+[project.scripts]
+rayleighstack-server = "rayleighstack_server:main"
+
+[tool.setuptools]
+py-modules = ["rayleighstack_server"]
